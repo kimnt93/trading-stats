@@ -4,7 +4,7 @@ title: "Period stats"
 summary: "A dashboard table of one dataset: each symbol's last close, change, low, high, place in the range and average volume over N bars."
 tags: [vth-community, dashboard, table, market]
 license: MIT
-support_url: https://github.com/kimnt93/kimnt93-period-stats/issues
+support_url: https://github.com/kimnt93/trading-stats/issues
 changelog:
   "1.0.0": "The first version: per-symbol stats of one dataset over the last 20, 60 or 250 bars, through host API 1 (market.read)."
 ---
