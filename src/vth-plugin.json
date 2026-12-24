@@ -2,7 +2,7 @@
   "schema": "vth.plugin.v1",
   "name": "period-stats",
   "title": "Period stats",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "entry": "index.html",
   "icon": "table",
   "host_api": 1,

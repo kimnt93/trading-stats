@@ -4,7 +4,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const path = require("node:path");
 
-const { statsOf, formatNumber, formatChange } = require(path.join(__dirname, "..", "1.0.0", "main.js"));
+const { statsOf, formatNumber, formatChange } = require(path.join(__dirname, "..", "src", "main.js"));
 
 const HISTORY = {
   symbol: ["B", "A", "A", "A", "B"],
