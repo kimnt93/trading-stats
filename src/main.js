@@ -1,5 +1,5 @@
 "use strict";
-// Period stats: one row per symbol of the dataset picked, over its last N bars: the last close, the
+// Trading stats: one row per symbol of the dataset picked, over its last N bars: the last close, the
 // change over the period, the period's low and high, where the last close sits in that range, and
 // the average volume. Read only, no network: the manifest's `connect` is empty, so the page's policy
 // blocks every request, and the only calls are vth.market.* and vth.ui.*. The top half is pure and
